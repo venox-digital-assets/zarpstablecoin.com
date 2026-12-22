@@ -1,8 +1,8 @@
 {
-  "supply": 83604002.92,
+  "supply": 84606402.92,
   "reserves": 87370469.76,
-  "transactions": 484643,
+  "transactions": 494993,
   "price_usd": 0.0605,
   "chart_points": [0.054, 0.0542, 0.0539, 0.0545, 0.0541, 0.0543],
-  "last_updated": "2026-12-14T09:38:00Z"
+  "last_updated": "2026-12-22T09:38:00Z"
 }
