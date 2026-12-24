@@ -91,7 +91,7 @@ npm run update:stats
   - `terms.astro`: Terms of Service.
   - `investment-policy.astro`: Investment policy statement for the reserves.
   - `api/`: API routes.
-- `src/legal/`: The legal texts, as Markdown, published word for word. `publication.ts` holds the dates shown on the terms and the investment policy.
+- `src/legal/`: The legal texts, as Markdown, published word for word. `publication.ts` holds the dates shown on the terms, the investment policy and the two privacy pages.
 - `src/data/`: Static JSON data files.
 - `public/`: Static assets (Logos, PDFs, Favicons). `public/CNAME` is required for GitHub Pages custom domain.
 - `scripts/`: Node.js maintenance scripts.

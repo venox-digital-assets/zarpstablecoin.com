@@ -41,15 +41,14 @@ is being prepared.
 
 ## 4. Assets
 
-4.1 At least **95 %** in: rand deposits with a Big Four bank; units in an ASISA-registered
-money-market fund of a top-tier manager (today the Old Mutual Money Market Fund, institutional
-class; others may be added); Treasury bills of up to 12 months.
+4.1 The reserves are held only in: rand deposits with a Big Four bank; units in an
+ASISA-registered money-market fund of a top-tier manager (today the Old Mutual Money Market Fund,
+institutional class; others may be added); Treasury bills of up to 12 months.
 
-4.2 Up to **5 %** in crypto assets for operations (network fees), nothing else. ZARP is never a
-reserve asset, whoever holds it. ZARP a partner returns for redemption is destroyed when Inves
-pays the rand. Inves does not keep it or issue it again.
+4.2 ZARP is never a reserve asset. ZARP a partner returns for redemption is destroyed when Inves
+pays the rand.
 
-4.3 **Prohibited:** equities, unlisted securities, derivatives (except board-approved hedging),
+4.3 **Prohibited:** equities, unlisted securities, derivatives,
 any offshore or non-rand exposure, lending of reserve assets.
 
 4.4 **Concentration:** today one fund, one manager. The board has not yet set a limit per fund.
@@ -58,7 +57,7 @@ any offshore or non-rand exposure, lending of reserve assets.
 
 5.1 Reserves are at all times at least **ZARP in circulation across all networks plus recorded,
 unclaimed ZARPY yield**, at one rand per token. Yield issued on a claim is backed at that moment
-by ZARP the contract issues to itself, so it is inside "ZARP in circulation".
+by ZARP the ZARPY contract issues to itself, so it is inside "ZARP in circulation".
 
 5.2 Every ZARP that exists counts as circulation, whoever holds it: partners, the ZARPY contract,
 and Inves itself. Inves holds ZARP of its own for market making and to manage liquidity across
@@ -90,8 +89,8 @@ the next attestation discloses it.
 ## 8. Reporting
 
 8.1 **Attestation.** Kempen Audit's agreed-upon-procedures report on reserves and supply, at
-<https://www.zarpstablecoin.com/transparency>. _Today:_ periodic. _Target, from ZARPY's launch:_ monthly, stating recorded yield,
-because the ZARPY yield cap may be raised only to attested yield. Inves is arranging that cadence
+<https://www.zarpstablecoin.com/transparency>. _Today:_ periodic. _Target, from ZARPY's launch:_
+monthly, stating recorded yield, because the ZARPY yield cap may be raised only to attested yield. Inves is arranging that cadence
 with Kempen.
 
 8.2 **Reconciliation.** _Today:_ the platform matches each bank payment to the issuance it funds

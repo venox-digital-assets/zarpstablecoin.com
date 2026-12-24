@@ -30,8 +30,8 @@ either (a) a licensed or registered financial institution, namely a bank, an aut
 services provider, a crypto asset service provider registered with the Financial Intelligence
 Centre, a collective investment scheme manager, an insurer or a market infrastructure; or (b) a
 juristic person that meets the thresholds Inves has set and has the expertise to assess ZARP.
-Paragraph (b) applies only once Inves has set those thresholds and stated them in its onboarding
-requirements; until then only a person in paragraph (a) is an institution. A natural person is not an
+Until Inves has set those thresholds and stated them in its onboarding
+requirements, only a person in paragraph (a) is an institution. A natural person is not an
 institution, and neither is a juristic person whose function is to collect money from natural
 persons for onward payment to Inves. Only an institution may be a verified partner.
 
@@ -68,7 +68,7 @@ clause 6, and no claim to any asset in those accounts.
 [investment policy](/investment-policy) and keeps at least one Rand for each ZARP in circulation across all networks,
 plus any yield it has recorded as owing to ZARPY holders. The return on the reserves is Inves's,
 earned in its own right, and no holder of ZARP or ZARPY has any entitlement to it. What Inves owes
-a ZARPY holder is yield under the ZARPY terms (clause 3.4), which is Inves's own obligation.
+a ZARPY holder is yield under the ZARPY terms (see clause 3.4), which is Inves's own obligation.
 
 3.4 Inves offers ZARPY, a separate token under separate terms, to partners it approves. An
 approved partner may stake ZARP into the ZARPY contract and is owed yield under the ZARPY terms,
@@ -121,10 +121,8 @@ holder name on the receiving bank account must match the name on the Partner's K
 and/or Inves's Compliance Programme, including verification of customer
 identification and anti-money laundering procedures.
 
-6.3 ZARP tokens sent to Inves's redemption address and redeemed for South
-African rands are destroyed on payment of the rand, in order to
-ensure that total circulating token supply does not exceed South African Rands held
-in Inves's treasury accounts.
+6.3 ZARP sent to Inves's redemption address and redeemed for rand is destroyed on payment of the
+rand, so that ZARP in circulation does not exceed the reserves.
 
 6.4 Redemption is paid from Inves's bank float, and for larger amounts after Inves sells
 investments, within two business days of receiving the ZARP.

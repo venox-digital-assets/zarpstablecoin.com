@@ -46,11 +46,11 @@ Inves does not sell personal information, does not use it for direct marketing, 
 
 | Recipient | What it receives, and why | Where |
 | --- | --- | --- |
-| **Totemiq Limited**, Inves's technology provider (registered in the Abu Dhabi Global Market) | Builds and runs the partner platform as Inves's *operator* under a written contract (POPIA section 21). It reads system logs and metrics, which are designed to exclude personal information. It reaches the platform's personal information only when Inves grants a named engineer time-limited access to resolve an incident. It never receives screening results | Works from the United Arab Emirates; the data stays in South Africa |
+| **Totemiq Limited**, Inves's technology provider (registered in the Abu Dhabi Global Market) | Builds the partner platform's software, and processes personal information for Inves as its *operator* in POPIA's sense, under a written contract (POPIA section 21). It reads system logs and metrics, which are designed to exclude personal information. It reaches the platform's personal information only when Inves grants a named engineer time-limited access to resolve an incident. It never receives screening results | Works from the United Arab Emirates; the data stays in South Africa |
 | **Amazon Web Services** | Hosts the platform: its database, portal sign-in and the emails it sends | Cape Town, South Africa |
 | | The partner portal's access logs and web firewall: your IP address, the page address and your browser details, kept for 30 days | United States |
 | **Google** (Google Workspace) | Email for inv.es and zarpstablecoin.com, and Inves's documents | Google's data centres, in several countries |
-| **Formspree** | The "Become a ZARP Partner" form and the CARF self-certification form on zarpstablecoin.com, which it forwards to us | United States |
+| **Formspree** | The "Become a ZARP Partner" form on zarpstablecoin.com, which it forwards to us | United States |
 | **Fly.io** and **Resend** | Inves's internal reporting dashboard, and the sign-in emails it sends | Johannesburg, South Africa (Fly.io); United States (Resend) |
 | **Discord** | Alerts to Inves's operations team about money received: the amount and the payment reference, never the payer's name. A name that a payer types into the reference appears in the alert | United States |
 | **Alchemy** and **Safe** | Blockchain data services. They see wallet addresses, never names | United States and other countries |
@@ -82,7 +82,7 @@ The platform keeps its data in South Africa. Personal information leaves South A
 | System and access logs | 30 days |
 | Emails and website messages | As long as we need to answer you, and then as long as any relationship that follows |
 
-**These periods are set, but not yet fully automated.** Inves does not yet record, for every record, the date its period starts, and it has no automatic de-identification yet. It is building both. Until they are in place, a record can be kept past its period. Once the period for your information has ended, you may ask us to de-identify it.
+**Inves is still building the system that applies these periods automatically.** Until it is in place, a record may be kept past its period. Once the period for your information has ended, you may ask us to de-identify it.
 
 ## How we protect it
 
@@ -90,7 +90,7 @@ The platform keeps its data in South Africa. Personal information leaves South A
 - Every portal user signs in with two-factor authentication.
 - Every change made in the platform is written to an audit record that the platform's own software cannot change or delete.
 - Access is given to named people only, and Totemiq's access is limited as described above.
-- **Today the platform runs in a transitional Amazon Web Services account** that ZARP Stablecoin (Pty) Ltd holds for Inves, and one person administers it for both Inves and Totemiq. Inves is moving the platform to accounts it owns, with its own administrators.
+- The platform runs in Amazon Web Services accounts that Inves owns. Records from Inves's pilot remain in an earlier account that ZARP Stablecoin (Pty) Ltd holds for Inves, until they are moved to Inves's accounts and that account is closed.
 
 If personal information is accessed or acquired by someone not authorised to have it, Inves tells the Information Regulator, and the people affected, as soon as reasonably possible.
 

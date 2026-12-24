@@ -25,7 +25,7 @@ The fields marked as required are required by the FIC Act or needed for the agre
 
 ## Who receives it
 
-- **Totemiq Limited**, Inves's technology provider, registered in the Abu Dhabi Global Market. It runs the partner platform as Inves's operator under a written contract. It reaches the platform's personal information only when Inves grants a named engineer access to resolve an incident, and it never receives screening results.
+- **Totemiq Limited**, Inves's technology provider, registered in the Abu Dhabi Global Market. It processes personal information for Inves under a written contract. It reaches the platform's personal information only when Inves grants a named engineer access to resolve an incident, and it never receives screening results.
 - **Amazon Web Services**, which hosts the platform in Cape Town.
 - **The Financial Intelligence Centre, the Financial Sector Conduct Authority and the South African Revenue Service**, when the law requires.
 
@@ -33,11 +33,11 @@ The privacy policy lists every other recipient.
 
 ## Outside South Africa
 
-The platform keeps its data in South Africa. **Totemiq reaches it from the United Arab Emirates.** Inves relies on POPIA section 72(1)(a): Totemiq is bound by a written agreement to process it on principles substantially similar to POPIA's, to pass it on only with Inves's written consent to a recipient bound in the same way, and to give you your rights through Inves. The portal's access logs (your IP address, the page address and your browser details) are kept by Amazon Web Services in the United States for 30 days. If you complete the tax-residence self-certification form on zarpstablecoin.com, Formspree, in the United States, delivers it to Inves.
+The platform keeps its data in South Africa. **Totemiq reaches it from the United Arab Emirates.** Inves relies on POPIA section 72(1)(a): Totemiq is bound by a written agreement to process it on principles substantially similar to POPIA's, to pass it on only with Inves's written consent to a recipient bound in the same way, and to give you your rights through Inves. The portal's access logs (your IP address, the page address and your browser details) are kept by Amazon Web Services in the United States for 30 days. The tax-residence self-certification is completed in the partner portal and kept with the platform's data in South Africa.
 
 ## How long
 
-Inves keeps the records the FIC Act requires for at least five years from the end of the business relationship, and five years from each transaction, then de-identifies them. A declined application is kept for five years from the decision. Inves does not yet de-identify records automatically when their period ends; it is building the means to.
+Inves keeps the records the FIC Act requires for at least five years from the end of the business relationship, and five years from each transaction, then de-identifies them. A declined application is kept for five years from the decision. Inves is still building the means to apply these periods automatically; until then a record may be kept past its period.
 
 ## Your rights
 
