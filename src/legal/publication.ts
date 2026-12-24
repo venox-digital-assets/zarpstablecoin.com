@@ -1,0 +1,4 @@
+// The dates shown on the terms and the investment policy pages.
+// Set lastUpdated on the day the pages are deployed, for example '1 January 2027'.
+export const lastUpdated = 'PUBLICATION-DATE';
+export const effective = '1 January 2027';

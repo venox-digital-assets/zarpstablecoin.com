@@ -88,8 +88,10 @@ npm run update:stats
   - `index.astro`: Homepage (Market snapshot, use cases).
   - `get-zarp.astro`: Ecosystem directory (Exchanges, Wallets, Partners).
   - `transparency.astro`: Live transparency dashboard (Audits, Proof of Reserves).
-  - `terms.astro`: Terms of Service (Native HTML version).
+  - `terms.astro`: Terms of Service.
+  - `investment-policy.astro`: Investment policy statement for the reserves.
   - `api/`: API routes.
+- `src/legal/`: The legal texts, as Markdown, published word for word. `publication.ts` holds the dates shown on the terms and the investment policy.
 - `src/data/`: Static JSON data files.
 - `public/`: Static assets (Logos, PDFs, Favicons). `public/CNAME` is required for GitHub Pages custom domain.
 - `scripts/`: Node.js maintenance scripts.
