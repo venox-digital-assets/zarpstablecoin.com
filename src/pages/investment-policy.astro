@@ -1,0 +1,14 @@
+---
+import LegalPage from '../layouts/LegalPage.astro';
+import { Content } from '../legal/investment-policy-statement.md';
+import { effective, lastUpdated } from '../legal/publication';
+---
+
+<LegalPage
+	title="Investment policy statement — the ZARP and ZARPY reserves"
+	pageTitle="Investment Policy | ZARP"
+	version={`Effective ${effective} · Last updated: ${lastUpdated}`}
+	description="The policy under which Inves Capital (Pty) Ltd, the issuer of ZARP, holds and invests the reserves for ZARP and ZARPY."
+>
+	<Content />
+</LegalPage>
